@@ -1,5 +1,7 @@
 # Grandpa's AI — MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wescorp-grandpasai-mcp-14ac24d7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wescorp-grandpasai-mcp-14ac24d7)
+
 **Connect your AI agent to 230+ curated research articles on age reversal,
 robotics, AI, and space colonization — in under a minute.**
 
